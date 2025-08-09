@@ -1,0 +1,203 @@
+
+body{
+    background-image: url(money\ heist\ background.jpg);
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+    width:99%;
+    font-family: 'Umba Sans', sans-serif;
+}
+
+nav{
+    color: white;
+    padding-top: 3.5rem;
+    margin-left:20px;
+    font-family: 'Umba Sans', sans-serif;
+}
+
+
+nav ul li{
+    text-decoration: none;
+    list-style: none;
+
+    
+    
+}
+.nav-bar{
+    padding: 20px;
+}
+nav ul{
+    margin-left: 20%;
+    margin-top:-3%;
+    display: flex;
+
+
+    
+}
+
+.icon{
+    
+  position: absolute;
+  left: 90%;
+  top:8%;
+    
+}
+.fa-magnifying-glass{
+ margin-left: -5rem;
+}
+.fa-magnifying-glass{
+    position: absolute;
+    left:85%;
+}
+#logo{
+    color:#bb252f;
+    position: absolute;
+    top:4%;
+    left: 50px;
+    font-family: 'Umba Sans', sans-serif;
+}
+.money-heist{
+    color: white;
+    margin-top: -5%;
+    font-family: 'Umba Sans', sans-serif;
+    /*font-family: 'Siwa Arabic', sans-serif;*/
+
+}
+.moneyheist-heading{
+    margin-top: 10rem;
+    margin-left: 33rem;
+}
+.money{
+    color:#be0612ed;
+}
+.fa-star{
+    color: yellow;
+    margin-top: 20rem;
+    padding: 20px;
+}
+
+
+.thumbs-icon{
+    margin-top: -4rem;
+    margin-left: 50rem;
+    letter-spacing: 6px;
+    font-size: 21px;
+}
+.stars{
+    margin-top: -28em;
+    margin-left: 48rem;
+    font-size: 12px;
+}
+.star-grey{
+    color: grey;
+    margin-left:-35px;
+}
+.star-two{
+    margin-left:-35px;
+}
+.star-three{
+    margin-left:-35px;
+}
+.star-four{
+    margin-left:-35px;
+}
+.bottom-of-thumbs-up{
+    margin-top: -2em;
+    margin-left: 50em;
+}
+
+.fraction{
+    position: absolute;
+    top: 42%;
+    left: 63%;
+}
+
+.lamld{
+    position: absolute;
+    top:42%;
+    left: 66%;
+    border-style: solid;
+    border-width: 1px;
+    padding-right: 10px;
+    padding-left: 10px;
+    margin-left: 10px;
+}
+.netflix-title{
+    margin-left: 6%;
+    margin-top: -1.3%;
+}
+button{
+    border-radius: 30px;
+    padding:20px;
+    padding-left: 20px;
+    width: 15%;
+    background-color: #d0e01d;
+    margin-left: 25%;
+    border: none;
+}
+.play-button{
+    position: absolute;
+    left:15%;
+    top:50%;
+}
+.fa-play{
+    position: absolute;
+    top:50%;
+    left:16%;
+    
+}
+
+.fa-play{
+    margin-top: -5%;
+}
+.my-list{
+    margin-left:62%;
+}
+.seasons-episode{
+    margin-left:70%;
+    margin-top: -35px;
+}
+
+
+
+.moneyheist-heading2{
+    margin-left:8%;
+    margin-top: 2%;
+}
+.netflix2{
+    margin-left:10%;
+    color:#ef0918c5;
+}
+.ending-footer{
+    margin-left: 40%;
+    margin-top: -8%;
+    font-family: 'Umba Sans', sans-serif;
+}
+.ending-icon{
+    margin-left: -5px;
+}
+
+.fa-brands{
+    padding-left: 10px;
+    padding-bottom: 10px;
+    padding-top: 1%;
+
+}
+
+
+/*
+nav ul{
+    margin-left: 10%;
+    margin-top:-2%;
+    display: flex;
+   
+}
+
+nav ul{
+    display: flex;
+    justify-content: space-between;
+}
+nav ul li{
+    text-decoration: none;
+    list-style: none;
+}*/ 
